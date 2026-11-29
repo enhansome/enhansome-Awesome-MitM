@@ -18,7 +18,7 @@
             "open_issues": 53,
             "owner": "evilsocket",
             "repo": "bettercap",
-            "stars": 2484,
+            "stars": 2485,
             "topics": [
               "bettercap",
               "ettercap",
@@ -144,7 +144,7 @@
             "open_issues": 13,
             "owner": "Crypt0s",
             "repo": "FakeDns",
-            "stars": 587,
+            "stars": 586,
             "topics": []
           },
           "title": "FakeDns",
@@ -233,7 +233,7 @@
             "open_issues": 571,
             "owner": "mitmproxy",
             "repo": "mitmproxy",
-            "stars": 47240,
+            "stars": 47249,
             "topics": [
               "debugging",
               "http",
@@ -565,7 +565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:58:04.321Z",
+    "last_updated": "2026-11-29T01:41:07.393Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of MitM frameworks on GitHub",
