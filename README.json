@@ -229,11 +229,11 @@
             "id": 519832,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T11:00:13Z",
-            "open_issues": 576,
+            "last_commit": "2026-12-02T08:02:58Z",
+            "open_issues": 583,
             "owner": "mitmproxy",
             "repo": "mitmproxy",
-            "stars": 47280,
+            "stars": 47298,
             "topics": [
               "debugging",
               "http",
@@ -329,7 +329,7 @@
             "open_issues": 15,
             "owner": "SySS-Research",
             "repo": "Seth",
-            "stars": 1456,
+            "stars": 1457,
             "topics": [
               "arp-spoofing",
               "mitm",
@@ -480,7 +480,7 @@
             "open_issues": 15,
             "owner": "xdavidhu",
             "repo": "mitmAP",
-            "stars": 1696,
+            "stars": 1697,
             "topics": [
               "access-point",
               "fake-ap",
@@ -565,7 +565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:35:56.091Z",
+    "last_updated": "2026-12-02T16:26:14.846Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of MitM frameworks on GitHub",
